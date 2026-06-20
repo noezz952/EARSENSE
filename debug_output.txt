@@ -1,0 +1,49 @@
+=======================================================
+  YOLO26 Ear Disease Detection - DEBUG VERSION
+=======================================================
+  Engine  : yolo26_nano.engine
+  Mode    : IMAGE
+  Conf    : 0.01
+=======================================================
+
+[INFO] Loading TensorRT engine...
+
+[DEBUG] === ENGINE BINDINGS ===
+  INPUT  'images': shape=(1, 3, 640, 640), dtype=DataType.FLOAT
+  OUTPUT 'output0': shape=(1, 300, 6), dtype=DataType.FLOAT
+[DEBUG] =======================
+
+[INFO] Engine berhasil dimuat!
+
+
+[INFO] Mode FOTO - file: /home/jetson/Documents/20260516_105908_raw.jpg
+[INFO] SPASI/ENTER = next | F = fullscreen | S = save | Q = quit
+
+
+[DEBUG] === POSTPROCESS ===
+[DEBUG] Jumlah output tensor: 1
+[DEBUG] Output 0 shape: (1, 300, 6), dtype: float32
+[DEBUG] Output 0 stats: min=-3.1250, max=659.0000, mean=255.9315
+[DEBUG] detections.shape setelah [0][0]: (300, 6)
+[DEBUG] Format diasumsi: (N, ≥6) - NMS-free [x1,y1,x2,y2,conf,cls]
+[DEBUG] Conf column (idx 4): min=0.0000, max=0.0073
+[DEBUG] Cls column (idx 5): min=0, max=4
+[DEBUG] Top 10 rows by conf:
+  conf=0.0073 cls=4 box=[167.5,11.8,641.5,537.0]
+  conf=0.0035 cls=2 box=[167.2,2.2,642.0,511.5]
+  conf=0.0017 cls=3 box=[167.2,2.2,642.0,511.5]
+  conf=0.0010 cls=1 box=[167.2,2.2,642.0,511.5]
+  conf=0.0009 cls=2 box=[147.8,3.5,643.0,513.5]
+  conf=0.0008 cls=4 box=[148.8,13.2,642.0,537.5]
+  conf=0.0008 cls=4 box=[167.2,2.2,642.0,511.5]
+  conf=0.0004 cls=4 box=[159.5,96.8,639.0,582.0]
+  conf=0.0004 cls=0 box=[167.2,2.2,642.0,511.5]
+  conf=0.0004 cls=0 box=[147.8,3.5,643.0,513.5]
+[DEBUG] =================
+
+[1/1] 20260516_105908_raw.jpg
+  Inferensi : 1649.0 ms
+  Deteksi   : 0 objek
+
+[INFO] Fullscreen: ON
+[INFO] Semua gambar selesai diproses.

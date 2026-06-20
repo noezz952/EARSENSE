@@ -1,0 +1,61 @@
+tson@jetson-desktop:~/Documents/Ear Deseases$ python3 yolo_ear_detect.py --mode manual --output ./hasil/
+=======================================================
+  YOLO26 Ear Disease Detection - DEBUG VERSION
+=======================================================
+  Engine  : yolo2600_nano.engine
+  Mode    : MANUAL
+  Conf    : 0.45
+=======================================================
+  Classes:
+    0: Acute_Otitis_Media
+    1: Cerumen_Impaction
+    2: Chronic_Otitis_Media
+    3: Myringosclerosis
+    4: Normal
+=======================================================
+
+[INFO] Loading TensorRT engine...
+
+[DEBUG] === ENGINE BINDINGS ===
+  INPUT  'images': shape=(1, 3, 640, 640), dtype=DataType.FLOAT
+  OUTPUT 'output0': shape=(1, 300, 6), dtype=DataType.FLOAT
+[DEBUG] =======================
+
+[INFO] Engine berhasil dimuat!
+
+
+[INFO] Mode WEBCAM MANUAL CAPTURE - kamera index 0
+[INFO] SPASI = capture & detect | F = fullscreen | Q = quit
+
+
+[CAPTURE #1] Memproses inferensi...
+
+[DEBUG] === POSTPROCESS ===
+[DEBUG] Jumlah output tensor: 1
+[DEBUG] Output 0 shape: (1, 300, 6), dtype: float32
+[DEBUG] Output 0 stats: min=-12.0000, max=774.0000, mean=230.7149
+[DEBUG] detections.shape setelah [0][0]: (300, 6)
+[DEBUG] Format diasumsi: (N, ≥6) - NMS-free [x1,y1,x2,y2,conf,cls]
+[DEBUG] Conf column (idx 4): min=0.0000, max=0.7861
+[DEBUG] Cls column (idx 5): min=0, max=4
+[DEBUG] Top 10 rows by conf:
+  conf=0.7861 cls=4(Normal) box=[-3.2,-2.8,647.0,632.0]
+  conf=0.0091 cls=4(Normal) box=[-0.8,-3.1,645.0,631.0]
+  conf=0.0076 cls=0(Acute_Otitis_Media) box=[-2.2,-2.5,644.0,625.0]
+  conf=0.0016 cls=4(Normal) box=[21.2,-2.5,640.0,627.0]
+  conf=0.0011 cls=4(Normal) box=[470.0,554.0,638.0,638.0]
+  conf=0.0010 cls=4(Normal) box=[512.5,556.5,639.0,638.0]
+  conf=0.0006 cls=4(Normal) box=[0.8,549.0,58.2,637.5]
+  conf=0.0006 cls=4(Normal) box=[12.9,566.5,139.1,766.0]
+  conf=0.0006 cls=4(Normal) box=[5.9,555.5,187.8,637.0]
+  conf=0.0005 cls=4(Normal) box=[4.8,556.5,152.5,637.0]
+[DEBUG] =================
+
+  Inferensi : 2576.8 ms
+  Deteksi   : 1 objek
+    → Normal: 0.79  [0,0,640,474]
+  [SAVED] ./hasil/capture_1_1779286923.jpg
+[INFO] Fullscreen: ON
+
+[INFO] Program dihentikan.
+
